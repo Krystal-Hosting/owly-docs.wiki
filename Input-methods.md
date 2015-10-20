@@ -1,0 +1,1 @@
+Owly supports input via MQTT and a HTTP REST API. Authentication is based upon input users, which are valid across all input methods. An input user can have access to multiple devices.
