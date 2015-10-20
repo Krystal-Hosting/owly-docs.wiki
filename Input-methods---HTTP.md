@@ -8,7 +8,7 @@ HTTP input is via a RESTful API, which can be found at: https://app.owly.uk/api
 	$ch = curl_init();
 	
 	// Set url
-	curl_setopt($ch, CURLOPT_URL, 'https://app.owly.uk:443/api/input/mqtt?topic=device_username/topic');
+	curl_setopt($ch, CURLOPT_URL, 'https://app.owly.uk/api/input/mqtt?topic=device_username/topic');
 	
 	// Set method
 	curl_setopt($ch, CURLOPT_CUSTOMREQUEST, 'POST');
