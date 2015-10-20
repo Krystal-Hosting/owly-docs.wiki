@@ -52,3 +52,15 @@ With cURL you must create a HTTP auth header manually by encoding your input use
 	
 	// Close request to clear up some resources
 	curl_close($ch);
+
+## Raw HTTP Request
+This example is mostly for reference
+
+	POST /api/input/mqtt?topic=device_username/topic HTTP/1.1
+	Content-Type: text/plain
+	Authorization: Basic BASE64_ENCODED_AUTH_STRING
+	Host: app.owly.uk
+	Connection: close
+	Content-Length: 2
+	
+	67
