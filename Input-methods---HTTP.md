@@ -53,6 +53,31 @@ With cURL you must create a HTTP auth header manually by encoding your input use
 	// Close request to clear up some resources
 	curl_close($ch);
 
+## JavaScript (jQuery)	
+	jQuery.ajax({
+	    url: "https://app.owly.uk/api/input/mqtt?" + jQuery.param({
+	        "topic": "device_username/topic",
+	    }),
+	    type: "POST",
+	    headers: {
+	        "Authorization": "Basic BASE64_ENCODED_AUTH_STRING",
+	        "Content-Type": "text/plain",
+	    },
+	    processData: false,
+	    data: "67",
+	})
+	.done(function(data, textStatus, jqXHR) {
+	    console.log("HTTP Request Succeeded: " + jqXHR.status);
+	    console.log(data);
+	})
+	.fail(function(jqXHR, textStatus, errorThrown) {
+	    console.log("HTTP Request Failed");
+	})
+	.always(function() {
+	    /* ... */
+	});
+
+
 ## Raw HTTP Request
 This example is mostly for reference
 
