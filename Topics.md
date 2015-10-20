@@ -1,4 +1,4 @@
-## Where to publish
+## Where to publish and subscribe
 You are permitted to publish to **any topic** so long as it is prefixed with a device username that is in your Owly account and assigned to the input user you are connecting with.
 
 **Important:** You are currently only provided with one input user, and it has access to every device in your account.
