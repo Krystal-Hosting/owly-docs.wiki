@@ -1,4 +1,13 @@
-HTTP input is via a RESTful API, which can be found at: https://app.owly.uk/api
+HTTP input is via a RESTful API, which can be found at: https://app.owly.uk/api/input/mqtt
+
+## cURL (via command line)
+With cURL you must create a HTTP auth header manually by encoding your input user username and input user password in the following format: username:password - **This is a standard HTTP Basic authentication header.**
+
+	curl -X "POST" "https://app.owly.uk/api/input/mqtt?topic=device_username/topic" \
+		-H "Authorization: Basic BASE64_ENCODED_AUTH_STRING" \
+		-H "Content-Type: text/plain" \
+		-d "67"
+
 
 ## PHP (cURL)
 
